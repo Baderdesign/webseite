@@ -407,3 +407,6 @@ nav ul a[aria-current="page"]{color:#F2CB6B}
 .home-hero .hex{transform:none;animation:none;border-radius:14px;filter:drop-shadow(0 24px 40px rgba(0,0,0,.55)) drop-shadow(0 0 40px rgba(217,169,63,.18))}
 .home-hero .hexwrap:hover .hex{transform:none}
 @media (max-width:860px){.home-hero .hexwrap{max-width:100%}}
+
+/* Bader Digital Kachel: Symbol überdeckt am Handy den Text nicht mehr */
+@media (max-width:860px){.tile.app{min-height:340px}.tile img.appicon{width:110px;height:110px;top:24px}}
