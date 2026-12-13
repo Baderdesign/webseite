@@ -410,3 +410,10 @@ nav ul a[aria-current="page"]{color:#F2CB6B}
 
 /* Bader Digital Kachel: Symbol überdeckt am Handy den Text nicht mehr */
 @media (max-width:860px){.tile.app{min-height:340px}.tile img.appicon{width:110px;height:110px;top:24px}}
+
+/* Preise: Leistungsliste */
+.pl-incl{list-style:none;margin:28px auto 0;padding:0;max-width:640px;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;color:#efe8da;font-size:15px}
+.pl-incl li{display:flex;gap:10px;align-items:baseline}
+.pl-incl li::before{content:"✓";color:#d6a73e;font-weight:800}
+@media (max-width:600px){.pl-incl{grid-template-columns:1fr}}
+.pl-price{flex-wrap:wrap;column-gap:8px}.pl-price small{white-space:nowrap}
